@@ -51,7 +51,7 @@ PHP 8.1 以上・PDO SQLite・mbstring（AI を使うなら curl）。レンタ�
 ## デモのデータ
 
 - 隠岐の島町（島根県）のホームページで公開されている、定例会の一般質問の会議録（PDF・6日分）と、事務事業の外部評価の報告書（PDF・令和3〜8年度）。
-  - 会議録: https://www.town.okinoshima.shimane.jp/soshiki/gikai/gyomu/1/74.html
+  - 会議録: https://www.town.okinoshima.shimane.jp/soshiki/gikaijimukyoku/gyomu/1/4/74.html
   - 利用ルール: https://www.town.okinoshima.shimane.jp/soshiki/somu/gyomu/11/3/1554.html — 「複製、公衆送信、翻訳・変形等の翻案等、自由に利用できます。商用利用も可能です」「政府標準利用規約（第2.0版）に準拠」。除かれているのはロゴ等だけ。robots.txt はありません（2027-01-01 に確かめた）。
 - `scripts/fetch_okinoshima.py` で PDF を取り（2秒おき）、`scripts/okinoshima_to_csv.py` で文字を取り出して `data/okinoshima/*.csv` にしています。出典の表示は `data/okinoshima/SOURCE.md`。
 - PDF から取り出した文字なので、原本と違う所がありえます。正式な記録は町の原本をご覧ください。
