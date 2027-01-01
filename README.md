@@ -5,7 +5,7 @@
 同じ論点で過去に誰が何を質問し、執行部が何と答えたかを、質問と答弁の組にして並べます。AI の設定をすれば、一般質問の下書きも作ります。
 
 - デモ: https://proto.exbridge.jp/kgikai/ （島根県隠岐の島町の公開資料）
-- 導入版: Kurage App Store（出品後にここへ URL を入れる）
+- 導入版: Kurage App Store https://kappstore.exbridge.jp/app.php?id=8bfb621f9396ab7b （税込110,000円）
 
 ## できること
 
