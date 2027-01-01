@@ -1,0 +1,10 @@
+outputs/
+data/raw/
+*.sqlite
+*.sqlite-*
+kgikai_data/
+public/kgikai_config.php
+__pycache__/
+.env
+public/kgikai_llm_config.php
+demo/kgikai_llm_config.php

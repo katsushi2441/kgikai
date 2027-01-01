@@ -1,0 +1,21 @@
+<?php
+/** Kurage 地方議会アシスト の設定。このファイルを kgikai_config.php という名前で、kgikai.php と同じ場所に置く。 */
+define('KG_COUNCIL', '〇〇市議会');                       // 画面に出す議会の名前
+define('KG_ADMIN_PASS', '');                             // 取り込み（?p=admin）の合言葉。12字以上。空なら取り込みの画面は閉じたまま
+define('KG_SOURCE_NOTE', '会議録・事務事業評価は〇〇市のホームページで公開されている資料をもとにしています。');  // 画面の下に出す出典
+
+// ---- Claude Code などの AI をつなぐ入口（MCP）。使わないなら空のまま ----
+// 24字以上。作り方の例: php -r "echo bin2hex(random_bytes(24));"
+define('KG_MCP_TOKEN', '');
+// define('KG_MCP_PUBLIC', false);                       // true にすると合言葉なしで読める（公開資料だけを入れた公開デモ向け）
+
+// ---- AI（LLM）。書いたときだけ「言い換えで探す」と「下書きを作る」が出る。空なら外へ何も送らない ----
+// OpenAI 互換の chat/completions を話すところ（自社の Ollama・社内の中継・契約している API など）
+define('KG_LLM_BASE', '');                               // 例: http://localhost:11434/v1（社内の Ollama など）
+define('KG_LLM_TOKEN', '');                              // 要らなければ空
+// define('KG_LLM_MODEL', 'gemma4:12b-it-qat');
+// define('KG_DRAFT_PER_HOUR', 10);                      // 下書きを作れる回数（1時間・1つの接続元あたり）
+// define('KG_DRAFT_PER_HOUR_ALL', 60);                  // 下書きを作れる回数（1時間・全体）
+
+// define('KG_BRAND_COLOR', '#0a7f76');                  // 画面の色（白い字が読める濃さの色）
+// define('KG_DATA_DIR', __DIR__ . '/kgikai_data');       // データの置き場。公開フォルダの外に置けるなら、そのほうが安全
